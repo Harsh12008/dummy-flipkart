@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dummy Flipkart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2>Dummy Flipkart</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Products...">
+            <button onclick="searchProduct()">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <div class="header-buttons">
+            <button id="loginBtn">Login</button>
+            <button id="logoutBtn">Logout</button>
+
+            <button id="cartBtn">
+                <i class="fas fa-shopping-cart"></i>
+                Cart (<span id="cartCount">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>Welcome to Dummy Flipkart</h1>
+        <p>Best Men's Fashion Collection</p>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="productContainer">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400" alt="T-Shirt">
+            <h3>Men T-Shirt</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('Men T-Shirt')">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400" alt="Jeans">
+            <h3>Blue Jeans</h3>
+            <p>₹999</p>
+            <button onclick="addToCart('Blue Jeans')">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400" alt="Shirt">
+            <h3>Formal Shirt</h3>
+            <p>₹799</p>
+            <button onclick="addToCart('Formal Shirt')">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=400" alt="Jacket">
+            <h3>Men Jacket</h3>
+            <p>₹1499</p>
+            <button onclick="addToCart('Men Jacket')">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400" alt="Shoes">
+            <h3>Casual Shoes</h3>
+            <p>₹1299</p>
+            <button onclick="addToCart('Casual Shoes')">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?w=400" alt="Watch">
+            <h3>Men Watch</h3>
+            <p>₹1999</p>
+            <button onclick="addToCart('Men Watch')">
+                Add To Cart
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Login Popup -->
+    <div class="login-box" id="loginBox">
+        <div class="login-content">
+            <h2>Login</h2>
+
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+
+            <button id="loginSubmit">Login</button>
+            <button id="closeLogin">Close</button>
+        </div>
+    </div>
+
+    <!-- Cart Popup -->
+    <div class="cart-box" id="cartBox">
+        <div class="cart-content">
+            <h2>Your Cart</h2>
+
+            <ul id="cartItems"></ul>
+
+            <button id="closeCart">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
